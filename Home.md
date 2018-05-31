@@ -4,7 +4,7 @@
 
 ## Table of Contents
 
-1. [Site Philoso[hy]
+1. [Site Philosophy]
 2. [Contributing]
 3. [Installing a Local Copy]
 4. [Editing Pages]
