@@ -1,3 +1,12 @@
 ## Welcome to the iitmcvg.github.io wiki!
 
-<img src=https://github.com/iitmcvg/iitmcvg.github.io/blob/master/assets/avatar.png width=300 height=300></img>
+<img src=https://github.com/iitmcvg/iitmcvg.github.io/blob/master/assets/avatar.png width=200 height=200></img>
+
+## Table of Contents
+
+1. [Site Philoso[hy]
+2. [Contributing]
+3. [Installing a Local Copy]
+4. [Editing Pages]
+5. [RoadMap]
+6. [Credits]
