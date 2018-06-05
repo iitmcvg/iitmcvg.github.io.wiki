@@ -9,4 +9,4 @@
 3. [[Installing a Local Copy|Installing a Local Copy]]
 4. [Editing Pages]
 5. [[RoadMap|RoadMap]]
-6. [Credits]
+6. [Credits](credits)
