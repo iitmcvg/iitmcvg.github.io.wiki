@@ -1,4 +1,4 @@
-# 3.Installing a Local Copy
+
 To set up a local copy of the site, clone the github repository and make your desired changes. Both Linux and MacOS are supported. 
 Now Install  [Jekyll](https://jekyllrb.com/) if you do not have it installed already. To view the changes locally, run the following from terminal:
  
