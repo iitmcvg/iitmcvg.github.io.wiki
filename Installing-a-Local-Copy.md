@@ -6,7 +6,7 @@ Now Install  [Jekyll](https://jekyllrb.com/) if you do not have it installed alr
 
 2. `bash utils/setup.sh`
 
-3.` bundle exec jekyll serve --drafts --trace`
+3. ` bundle exec jekyll serve --drafts --trace`
 
 Or
 
